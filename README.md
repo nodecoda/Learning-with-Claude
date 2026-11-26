@@ -68,7 +68,8 @@
   - LLVM 24 龙芯 LoongArch 全栈：树审计/ISA/Feature/ABI → TableGen/MC → SelectionDAG/LSX/LASX → 机器 pass → Clang/builtins/compiler-rt → LLD 重定位/relaxation → 上游 PR；31 章 + 5 练习 + PR-ready final（38 篇 10.1k 行），以 ct-instr-trunk 与 #239812 为基线，端到端跑通 clang→ld.lld→qemu，简体中文
 - [riscv_maintenance](./compilers/riscv_maintenance/README.md)
   - LLVM 24 RISC-V 上游维护与贡献：树审计 → 扩展/Subtarget → TableGen/MC → ABI/栈帧/TLS/LLD → SelectionDAG/RVV → 机器 pass → Clang/builtins → lit/调试/贡献流程；32 章 + 5 练习 + PR-ready final（39 篇 21,284 行），以 ct-instr-trunk 的 analysis/riscv-maintenance 分支为基线，所有实验在 X86;AArch64;RISCV 构建上真跑，简体中文
-
+- [mlir_dialect_engineering](./compilers/mlir_dialect_engineering/README.md)
+  - MLIR 24 方言工程：源码级 IR/Storage/bytecode → ODS 生成物 → trait/interface → 从零实现 qtx 量化方言（参数化类型 + 6 op）→ fold/canonicalize → DialectConversion/TypeConverter/Bufferization → 降到 LLVM 并真跑可执行文件 → 测试/调试/性能/上游评审；32 章 + 4 练习 + upstream-ready qtx final（39 篇 19,127 行 + 2,491 行参考实现，lit 5/5），基线 24.0.0git（pr-ctpop），简体中文；已完成 (2026-11-26)
 - [mlir_maintenance](./compilers/mlir_maintenance/README.md)
   - LLVM 24 MLIR 上游维护与贡献：树审计/构建/lit → 核心 IR 不变量 → Pass/Pattern/Analysis → ODS/方言演化 → Conversion/Bufferization → Linalg/OpenMP/GPU → 测试/PR/贡献地图；32 章 + 5 练习 + PR-ready final（39 篇），以 ct-instr-trunk 的 analysis/mlir-maintenance 分支为基线，所有实验在 clang;lld;mlir 构建上真跑，简体中文
 - [llvm_lit](./compilers/llvm_lit/README.md)
