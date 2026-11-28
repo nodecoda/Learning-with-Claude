@@ -72,6 +72,8 @@
   - MLIR 24 方言工程：源码级 IR/Storage/bytecode → ODS 生成物 → trait/interface → 从零实现 qtx 量化方言（参数化类型 + 6 op）→ fold/canonicalize → DialectConversion/TypeConverter/Bufferization → 降到 LLVM 并真跑可执行文件 → 测试/调试/性能/上游评审；32 章 + 4 练习 + upstream-ready qtx final（39 篇 19,127 行 + 2,491 行参考实现，lit 5/5），基线 24.0.0git（pr-ctpop），简体中文；已完成 (2026-11-26)
 - [mlir_maintenance](./compilers/mlir_maintenance/README.md)
   - LLVM 24 MLIR 上游维护与贡献：树审计/构建/lit → 核心 IR 不变量 → Pass/Pattern/Analysis → ODS/方言演化 → Conversion/Bufferization → Linalg/OpenMP/GPU → 测试/PR/贡献地图；32 章 + 5 练习 + PR-ready final（39 篇），以 ct-instr-trunk 的 analysis/mlir-maintenance 分支为基线，所有实验在 clang;lld;mlir 构建上真跑，简体中文
+- [mlir_dialect_anatomy](./compilers/mlir_dialect_anatomy/README.md)
+  - LLVM 24 MLIR 方言解剖：tensor/memref/linalg/vector/scf/llvm 六个生产方言逐个开膛 → gpu → affine/transform 选学；39 章 + 6 练习 + tensor→linalg→vector→llvm 端到端 final（47 篇 18,972 行），每个断言带源码坐标与可复现实验，简体中文；已完成 (2026-11-28)
 - [llvm_lit](./compilers/llvm_lit/README.md)
   - LLVM 24 lit 深潜：从一条 RUN 行到 llvm/utils/lit 源码，覆盖发现/配置/shell/directives/替换/并行/报告/诊断，26 章 + 4 练习 + 可发布框架 final（32 篇 15,483 行）；完全零基础可读，全部关键输出本机真跑，简体中文；已完成 (2026-11-08)
 
