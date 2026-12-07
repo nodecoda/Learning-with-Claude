@@ -20,3 +20,4 @@
 - [Project: llvm_source_reviewer course scope](user_llvm_source_reviewer_learning.md) — LLVM 24 全树源码阅读 + 上游 review：33 章 + 5 练习 + review-ready PR final（40 篇 16,832 行）；基线 7c7a9072f736；已完成 (2026-11-20)
 - [Project: mlir_dialect_engineering course scope](user_mlir_dialect_engineering_learning.md) — LLVM 24 MLIR 方言工程：32 章 + 4 练习 + upstream-ready qtx final；源码树 pr-ctpop，24.0.0git；已完成 (2026-11-26)，39 篇 19,127 行 + qtx 参考实现 2,491 行 (lit 5/5)
 - [Project: mlir_dialect_anatomy course scope](user_mlir_dialect_anatomy_learning.md) — LLVM 24 MLIR 方言解剖：39 章 + 6 练习 + tensor→linalg→vector→llvm 端到端 final；六个生产方言 + GPU + affine/transform；已完成 (2026-11-28)，47 篇 18,972 行，关键实验本机实测，GPU 目标码部分逐条标 guided
+- [Project: pmpp course scope](user_pmpp_learning.md) — PMPP 4th ed. 精读：29 章 + 4 练习 + mini DL kernel suite final；GTX 1050 sm_61 实测，面向 GPU 性能工程与 GPGPU 编译器岗；已完成 (2026-12-07)，35 篇 15,990 行，索引同步

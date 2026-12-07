@@ -31,6 +31,8 @@
 
 - [gpu_cuda](./parallel/gpu_cuda/README.md)
   - GPU/CUDA/平行運算大課：CPU 平行地基（SIMD/OpenMP/patterns）→ GPU 架構（SM/記憶體階層/warp/occupancy）→ CUDA 程式設計 → 優化重頭戲（coalescing/bank conflict/ILP/divergence/reduction 七版/profiling）→ 深挖 PTX/SASS/Tensor Core → 生態（cuBLAS/Thrust/Triton）→ AI kernel（GEMM/卷積/FlashAttention/量化/PyTorch ext），44 章 + 6 練習 + 手刻優化 GEMM/mini-FlashAttention final，接 cpu_design/ssa_optimizations/ml，Colab T4 為基準
+- [pmpp](./parallel/pmpp/README.md)
+  - PMPP 4th ed. 精读：频率墙/功耗墙/内存墙 → 异构数据并行 → SM/warp/occupancy → tiling/coalescing/roofline → 卷积/stencil/histogram/reduction/scan/merge/sort → 稀疏/图/深度学习/Tensor Core/FlashAttention → streams/CDP/cp.async/TMA，29 章 + 4 练习 + mini DL kernel suite final；以 GTX 1050 (sm_61) 实测为基线，ncu 不可用处标 guided，并接 PTX/SASS 与 Triton/MLIR 编译器视角，简体中文
 
 ### compilers/
 
