@@ -22,3 +22,4 @@
 - [Project: mlir_dialect_anatomy course scope](user_mlir_dialect_anatomy_learning.md) — LLVM 24 MLIR 方言解剖：39 章 + 6 练习 + tensor→linalg→vector→llvm 端到端 final；六个生产方言 + GPU + affine/transform；已完成 (2026-11-28)，47 篇 18,972 行，关键实验本机实测，GPU 目标码部分逐条标 guided
 - [Project: pmpp course scope](user_pmpp_learning.md) — PMPP 4th ed. 精读：29 章 + 4 练习 + mini DL kernel suite final；GTX 1050 sm_61 实测，面向 GPU 性能工程与 GPGPU 编译器岗；已完成 (2026-12-07)，35 篇 15,990 行，索引同步
 - [Project: ai_visual_production course scope](user_ai_visual_production_learning.md) — AI 视觉内容生产：图片 → 视频 → 剪辑的交付物驱动流水线，24 章 + 4 练习 + 30–60 秒成片 final；已完成 (2026-12-17)，30 篇 9,324 行，索引同步
+- [Project: comfyui course scope](user_comfyui_learning.md) — ComfyUI 本地工作流实战：节点图/采样/模型 → 角色与风格一致性 → Wan/LTX 视频 → API/批处理/排错/自定义节点，28 章 + 5 练习 + 工作流包 final；已完成 (2026-12-17)，35 篇 14,600 行，索引同步

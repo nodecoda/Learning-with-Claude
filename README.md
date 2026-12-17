@@ -22,6 +22,8 @@
 
 - [ai_visual_production](./creative_ai/ai_visual_production/README.md)
   - AI 视觉内容生产：图片生成 → 视频创作 → 剪辑的交付物驱动流水线，提示词/角色/风格一致性 → 图生视频与分镜 → 粗剪/节奏/声音/字幕/瑕疵救援，24 章 + 4 练习 + 30–60 秒成片 final，简体中文
+- [comfyui](./creative_ai/comfyui/README.md)
+  - ComfyUI 本地工作流实战：环境与节点图 → 模型/采样/ControlNet/IP-Adapter/LoRA 角色与风格一致性 → Wan/LTX 图生视频与多镜头 → Subgraph/Server API/批处理/排错/自定义节点，28 章 + 5 练习 + 可复现角色短片工作流包 final，简体中文
 
 ### architecture/
 
