@@ -18,6 +18,11 @@
 - [spec_driven_development](./ai/spec_driven_development/README.md)
   - 用 SDD + DDD 和 AI 協作：軟工地基 + 需求工程(EARS/BDD) + 領域驅動設計 + Spec Kit/Kiro 實戰 + 自建 pipeline + 實測批判，45 章 + 6 練習 + 完整 SDD final
 
+### creative_ai/
+
+- [ai_visual_production](./creative_ai/ai_visual_production/README.md)
+  - AI 视觉内容生产：图片生成 → 视频创作 → 剪辑的交付物驱动流水线，提示词/角色/风格一致性 → 图生视频与分镜 → 粗剪/节奏/声音/字幕/瑕疵救援，24 章 + 4 练习 + 30–60 秒成片 final，简体中文
+
 ### architecture/
 
 - [riscv](./architecture/riscv/README.md)

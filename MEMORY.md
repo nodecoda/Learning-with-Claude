@@ -21,3 +21,4 @@
 - [Project: mlir_dialect_engineering course scope](user_mlir_dialect_engineering_learning.md) — LLVM 24 MLIR 方言工程：32 章 + 4 练习 + upstream-ready qtx final；源码树 pr-ctpop，24.0.0git；已完成 (2026-11-26)，39 篇 19,127 行 + qtx 参考实现 2,491 行 (lit 5/5)
 - [Project: mlir_dialect_anatomy course scope](user_mlir_dialect_anatomy_learning.md) — LLVM 24 MLIR 方言解剖：39 章 + 6 练习 + tensor→linalg→vector→llvm 端到端 final；六个生产方言 + GPU + affine/transform；已完成 (2026-11-28)，47 篇 18,972 行，关键实验本机实测，GPU 目标码部分逐条标 guided
 - [Project: pmpp course scope](user_pmpp_learning.md) — PMPP 4th ed. 精读：29 章 + 4 练习 + mini DL kernel suite final；GTX 1050 sm_61 实测，面向 GPU 性能工程与 GPGPU 编译器岗；已完成 (2026-12-07)，35 篇 15,990 行，索引同步
+- [Project: ai_visual_production course scope](user_ai_visual_production_learning.md) — AI 视觉内容生产：图片 → 视频 → 剪辑的交付物驱动流水线，24 章 + 4 练习 + 30–60 秒成片 final；已完成 (2026-12-17)，30 篇 9,324 行，索引同步
