@@ -20,6 +20,8 @@
 
 ### creative_ai/
 
+- [ai_audiovisual_expression](./creative_ai/ai_audiovisual_expression/README.md)
+  - AI 视听表达：把想法变成可信的图片、视频与声音——意图/Brief/信息架构 → 视觉与音频修辞 → 图片/视频/声音可信度 → 受众测试与复盘 → 伦理与长期信任，27 章 + 5 练习 + 可信表达包 final，简体中文
 - [ai_comic_drama](./creative_ai/ai_comic_drama/README.md)
   - AI 漫剧全流程：题材钩子与连载编剧 → 分镜与竖屏导演语法 → 角色圣经/风格卡/动态漫差分 → 图生视频/配音口型/剪辑节奏 → 系列化量产与平台商业化，26 章 + 5 练习 + 6 集迷你漫剧 final，简体中文
 - [ai_visual_production](./creative_ai/ai_visual_production/README.md)
