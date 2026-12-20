@@ -25,3 +25,4 @@
 - [Project: comfyui course scope](user_comfyui_learning.md) — ComfyUI 本地工作流实战：节点图/采样/模型 → 角色与风格一致性 → Wan/LTX 视频 → API/批处理/排错/自定义节点，28 章 + 5 练习 + 工作流包 final；已完成 (2026-12-17)，35 篇 14,600 行，索引同步
 - [Project: ai_comic_drama course scope](user_ai_comic_drama_learning.md) — AI 漫剧全流程：编剧钩子/分镜/角色圣经/动态漫/配音剪辑/连载量产与平台商业化，26 章 + 5 练习 + 6 集迷你漫剧 final；已完成 (2026-12-20)，33 篇 14,542 行，索引同步
 - [Project: ai_audiovisual_expression course scope](user_ai_audiovisual_expression_learning.md) — AI 视听表达：意图/Brief/信息架构/视觉音频修辞/证据与可信度/受众测试/伦理与长期信任，27 章 + 5 练习 + 可信表达包 final；已完成 (2026-12-20)，34 篇 15,231 行，索引同步
+- [Project: fpga_compiler_bridge course scope](user_fpga_compiler_bridge_learning.md) — 面向编译器工程师的 FPGA 切入课：RTL/时序地基 → AXI/DMA/加速器 → HLS/MLIR/CIRCT/Calyx；12 章 + 4 练习 + 端到端 final；已完成 (2026-12-20)，18 篇 7,418 行，索引同步

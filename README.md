@@ -37,6 +37,8 @@
   - Cortex-A/M 雙線，從 ISA 到 JTAG，自刻 STM32 韌體與 Cortex-M3 mini RTOS-lite
 - [cpu_design](./architecture/cpu_design/README.md)
   - 用 SystemVerilog 從零打造 pipelined RISC-V core（補 riscv ISA 層與 compiler_backend 之間的 RTL/微架構斷層）：數位邏輯地基 → 單週期 RV32I → 五級 pipeline/hazard/forwarding → 分支預測 → cache/Sv32 VM/AXI → CSR/trap/中斷，verilator + spike 逐指令對拍，40 章 + 5 練習 + pipelined core final
+- [fpga_compiler_bridge](./architecture/fpga_compiler_bridge/README.md)
+  - 面向编译器工程师的 FPGA 切入课：RTL/时序/验证地基 → AXI/DMA/加速器 → HLS/MLIR/CIRCT/Calyx → 端到端加速器编译；12 章 + 4 练习 + 端到端加速器编译器 final，简体中文
 
 ### parallel/
 
