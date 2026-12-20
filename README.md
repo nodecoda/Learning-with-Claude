@@ -20,6 +20,8 @@
 
 ### creative_ai/
 
+- [ai_comic_drama](./creative_ai/ai_comic_drama/README.md)
+  - AI 漫剧全流程：题材钩子与连载编剧 → 分镜与竖屏导演语法 → 角色圣经/风格卡/动态漫差分 → 图生视频/配音口型/剪辑节奏 → 系列化量产与平台商业化，26 章 + 5 练习 + 6 集迷你漫剧 final，简体中文
 - [ai_visual_production](./creative_ai/ai_visual_production/README.md)
   - AI 视觉内容生产：图片生成 → 视频创作 → 剪辑的交付物驱动流水线，提示词/角色/风格一致性 → 图生视频与分镜 → 粗剪/节奏/声音/字幕/瑕疵救援，24 章 + 4 练习 + 30–60 秒成片 final，简体中文
 - [comfyui](./creative_ai/comfyui/README.md)
