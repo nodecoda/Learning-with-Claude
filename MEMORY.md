@@ -26,3 +26,4 @@
 - [Project: ai_comic_drama course scope](user_ai_comic_drama_learning.md) — AI 漫剧全流程：编剧钩子/分镜/角色圣经/动态漫/配音剪辑/连载量产与平台商业化，26 章 + 5 练习 + 6 集迷你漫剧 final；已完成 (2026-12-20)，33 篇 14,542 行，索引同步
 - [Project: ai_audiovisual_expression course scope](user_ai_audiovisual_expression_learning.md) — AI 视听表达：意图/Brief/信息架构/视觉音频修辞/证据与可信度/受众测试/伦理与长期信任，27 章 + 5 练习 + 可信表达包 final；已完成 (2026-12-20)，34 篇 15,231 行，索引同步
 - [Project: fpga_compiler_bridge course scope](user_fpga_compiler_bridge_learning.md) — 面向编译器工程师的 FPGA 切入课：RTL/时序地基 → AXI/DMA/加速器 → HLS/MLIR/CIRCT/Calyx；12 章 + 4 练习 + 端到端 final；已完成 (2026-12-20)，18 篇 7,418 行，索引同步
+- [Project: antt course scope](user_antt_learning.md) — 面向编译器/Rust 工程师的 AnTT 证明助手与 Rattle 验证：依赖类型/路径/HIT/tactic/内核 TCB/Rattle 集成，32 章 + 5 练习 + 复检 final；已完成 (2026-12-21)，39 篇 17,905 行，AnTT 部分本机实测，Rattle 部分 guided
