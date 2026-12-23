@@ -29,3 +29,4 @@
 - [Project: antt course scope](user_antt_learning.md) — 面向编译器/Rust 工程师的 AnTT 证明助手与 Rattle 验证：依赖类型/路径/HIT/tactic/内核 TCB/Rattle 集成，32 章 + 5 练习 + 复检 final；已完成 (2026-12-21)，39 篇 17,905 行，AnTT 部分本机实测，Rattle 部分 guided
 - [Project: pytorch course scope](user_pytorch_learning.md) — PyTorch 全栈（面向编译器/GPU 背景）：Tensor/Dispatcher/Autograd/nn/训练/性能与 torch.compile/自定义算子/分布式/导出，32 章 + 5 练习 + 端到端 final；已完成 (2026-12-22)，39 篇 18,649 行，torch 2.16.0+cpu 实测，CUDA/分布式部分 guided，索引同步
 - [Project: mmwave_radar course scope](user_mmwave_radar_learning.md) — 车载毫米波雷达嵌入式软件完整转岗：36 章 + 4 练习 + Final，纯仿真路线（Python/NumPy、host C、QEMU Cortex-M、虚拟 CAN），覆盖雷达 SoC 固件与 ADAS 域控/Linux SoC 两条方向；已完成 (2026-12-23)，42 篇 14,738 行，pytest 56 passed，Final 6 场景 PASS
+- [Project: bluetooth_audio course scope](user_bluetooth_audio_learning.md) — 蓝牙软件工程师完整转岗：36 章 + 4 练习 + Final，纯仿真路线（Python/NumPy、host C、QEMU Cortex-M），覆盖 BLE/MCU 固件与蓝牙音频产品两条方向；已完成 (2026-12-23)，42 篇 5,094 行，pytest 33 passed，Final 8 场景 PASS
