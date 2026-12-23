@@ -282,3 +282,5 @@
 
 - [firebase](./web/firebase/README.md)
   - Firebase 核心後端 Web+JS 全套(補 repo 缺的「BaaS/雲端後端」)：理論(BaaS 取捨/前端直連的安全模型/認證 vs 授權) → Auth(email/Google/匿名/狀態管理) → Firestore(CRUD/onSnapshot 即時同步底層/NoSQL 建模/索引/交易) → Security Rules(唯一防線/欄位驗證/角色，本課靈魂) → Storage/Hosting/Emulator/計費，全程 v9+ modular、Firebase JS SDK v12.18.0，Auth/Firestore/Rules/Storage 皆用 emulator(portable JDK) 真跑驗證(規則測試多組全綠)，23 章 + 3 練習 + 即時筆記板 final
+- [iot_fullstack](./web/iot_fullstack/README.md)
+  - 面向系统工程师的 IoT 全栈主线：JD 拆解 → Go 后端/MQTT/时序库/鉴权/OTA → React 运维面板 → ESP32 生产固件(ESP-IDF/FreeRTOS) → 架构与产品思维 → AI 辅助开发与系统测试台，32 章 + 4 练习 + 端到端 IoT 平台 final；Go + PostgreSQL/TimescaleDB + EMQX + TypeScript/React + ESP-IDF/模拟器，Python 仅作 AI/测试胶水
