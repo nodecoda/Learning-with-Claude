@@ -220,6 +220,8 @@
 
 - [protocols](./embedded/protocols/README.md)
   - ESP32 嵌入式通訊協議：SPI/I2C/UART/RS-485/Modbus/CAN/BLE/LoRa/Zigbee/USB/Ethernet，全程 register-level，不靠 HAL，26 章 + 3 練習 + 工業閘道器 final
+- [mmwave_radar](./embedded/mmwave_radar/README.md)
+  - 车载毫米波雷达嵌入式软件完整转岗：FMCW 信号链与定点化、Cortex-M 裸机/QEMU、SPI/LVDS/车载以太网、CAN FD/ISO-TP/UDS/OTA、BIST/功能安全，覆盖雷达 SoC 固件与 ADAS 域控/Linux SoC 两条方向；36 章 + 4 练习 + 端到端雷达 ECU 仿真 final
 
 ### interview/
 
