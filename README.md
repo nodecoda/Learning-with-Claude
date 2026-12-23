@@ -224,6 +224,8 @@
   - 车载毫米波雷达嵌入式软件完整转岗：FMCW 信号链与定点化、Cortex-M 裸机/QEMU、SPI/LVDS/车载以太网、CAN FD/ISO-TP/UDS/OTA、BIST/功能安全，覆盖雷达 SoC 固件与 ADAS 域控/Linux SoC 两条方向；36 章 + 4 练习 + 端到端雷达 ECU 仿真 final
 - [bluetooth_audio](./embedded/bluetooth_audio/README.md)
   - 蓝牙软件工程师转岗：BLE 协议栈/GATT/SMP、Cortex-M/RTOS、A2DP/HFP/LE Audio/LC3、TWS 与功耗/产测；36 章 + 4 练习 + 端到端蓝牙音频设备仿真 final
+- [pd_charger](./embedded/pd_charger/README.md)
+  - PD 充电器协议开发完整转岗：USB-C/CC、BMC/PD 消息、PDO/RDO/PPS/AVS/EPR、策略引擎、功率级/保护/热、Cortex-M 固件/QEMU、兼容矩阵与 Linux Type-C/power_supply；36 章 + 4 练习 + 端到端 PD 充电器仿真 final
 
 ### interview/
 
