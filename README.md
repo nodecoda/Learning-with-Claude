@@ -245,6 +245,8 @@
   - 地端 LLM 全端工程：pre-training 原理 + QLoRA fine-tuning + Ollama 部署，CPU 跑得動，34 章 + 4 練習 + 地端繁中小模型 final
 - [pytorch](./ml/pytorch/README.md)
   - PyTorch 全栈运行时：Tensor/stride/内存语义 → Dispatcher → Autograd 引擎 → nn/数据管线/训练系统 → 性能与 torch.compile 边界 → 自定义算子与分布式 → 导出/推理；32 章 + 5 练习 + 端到端 mini 训练-编译-导出 final（39 篇），torch 2.16.0+cpu 实测，CUDA/分布式部分 guided，简体中文
+- [vllm](./ml/vllm/README.md)
+  - vLLM 0.35.0 推理引擎深挖：KV cache 账本 → PagedAttention/BlockPool/前缀缓存/混合 KV → 连续批处理与 V1 调度器 → ModelRunner/Attention backend/采样 → 并行/量化/编译 → 服务栈与调优 → 源码改动；34 章 + 5 练习 + mini-vLLM final（41 篇 19,744 行），CPU wheel 0.35.0+cpu 实测（pytest 733 passed），GPU 部分 guided，简体中文
 
 ### passive_income_with_ai/
 
