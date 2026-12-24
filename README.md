@@ -69,6 +69,8 @@
   - 自己造 mini AI 编译器：25 章 + 4 練習 + C/LLVM 雙後端 final，含可運行實作與測試
 - [inductor_deep_dive](./compilers/inductor_deep_dive/README.md)
   - TorchInductor 单栈深入：24 章 + 4 练习 + final；读 compile_fx/scheduler/codegen 源码，写自定义 pass 与 lowering
+- [pytorch_compiler_stack](./compilers/pytorch_compiler_stack/README.md)
+  - 独立导入的 PyTorch 编译器技术栈大包：Inductor（编译器视角 12 章 / 类设计 9 章 / 阶段骨架 5 篇）→ vLLM 工业编译实战 15 章 → ATen 算子 17 章 → Triton 15 章 + 高层导论 → MLIR 两阶段（4 章 + Ch0–13）；147 篇 85.6k 行 + 18 校验脚本 + 3 SVG + 1 PDF，简体中文
 - [riscv_backend](./compilers/riscv_backend/README.md)
   - LLVM 23.1.4 RISC-V 完整後端：TableGen/編碼 → MC/組譯/反組譯 → 暫存器/ABI/堆疊框 → Legalizer/SelectionDAG/GlobalISel → 偽指令/排程/AsmPrinter → 重定位/RVV/自訂指令，24 章 + 4 練習 + final
 - [ai_to_edge](./compilers/ai_to_edge/README.md)
